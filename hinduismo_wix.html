@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hinduismo: geografía, historia y religión</title>
+  <style>
+    :root {
+      --ink: #2b2026;
+      --muted: #70636a;
+      --paper: #fff7f4;
+      --band: #fff0f4;
+      --card: #ffffff;
+      --accent: #9f2f5d;
+      --accent-2: #277178;
+      --line: #ead1dc;
+      --gold: #c89835;
+      --rose: #f5c7d9;
+      --soft: #fbefe8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      background:
+        linear-gradient(180deg, #fff7f4 0%, #fffaf2 48%, #f7fbfb 100%);
+      color: var(--ink);
+      line-height: 1.72;
+    }
+
+    .page {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+
+    .hero {
+      min-height: 430px;
+      display: grid;
+      align-items: end;
+      position: relative;
+      padding: 50px;
+      color: #ffffff;
+      background:
+        linear-gradient(120deg, rgba(48, 18, 35, 0.88), rgba(159, 47, 93, 0.44) 48%, rgba(39, 113, 120, 0.22)),
+        linear-gradient(to top, rgba(0, 0, 0, 0.46), rgba(0, 0, 0, 0.08)),
+        url("https://www.easternengineeringgroup.com/wp-content/themes/yootheme/cache/d1/meenakshi-temple-architecture-gopuram-detail-d17bbffc.webp");
+      background-position: center;
+      background-size: cover;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 22px 55px rgba(104, 51, 73, 0.2);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.54);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+
+    .hero div {
+      position: relative;
+      z-index: 1;
+    }
+
+    .kicker {
+      display: inline-block;
+      margin: 0 0 14px;
+      padding: 7px 12px;
+      color: #fff8fb;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      max-width: 840px;
+      font-size: clamp(38px, 7vw, 70px);
+      line-height: 1;
+      letter-spacing: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.34);
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 0;
+      font-size: 19px;
+      color: #fff9fb;
+    }
+
+    .note {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.72);
+      border-left: 4px solid var(--rose);
+      border-radius: 8px;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 22px 0 6px;
+      padding: 12px;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 14px 28px rgba(104, 51, 73, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 7px 13px;
+      color: #77314d;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      background: #fff7fa;
+      border: 1px solid #f0cddd;
+      border-radius: 999px;
+      transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+    }
+
+    .nav a:hover {
+      color: #ffffff;
+      background: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .section {
+      margin: 34px 0;
+      padding: 34px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 14px 34px rgba(104, 51, 73, 0.08);
+    }
+
+    .section > p {
+      font-size: 16px;
+      max-width: 930px;
+    }
+
+    .section:nth-of-type(even) {
+      background: linear-gradient(180deg, #ffffff 0%, #fffafc 100%);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: clamp(27px, 4vw, 34px);
+      letter-spacing: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #f3d5df;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: var(--accent-2);
+      font-size: 21px;
+      letter-spacing: 0;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .item {
+      padding: 18px;
+      background:
+        linear-gradient(180deg, #ffffff 0%, var(--band) 100%);
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 18px rgba(104, 51, 73, 0.06);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(104, 51, 73, 0.11);
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+    }
+
+    .image-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .visual-strip {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+      align-items: stretch;
+      margin-top: 24px;
+    }
+
+    .visual-card {
+      position: relative;
+      min-height: 280px;
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      box-shadow: 0 16px 34px rgba(104, 51, 73, 0.12);
+      background: #ffffff;
+    }
+
+    .visual-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 280px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .visual-card span {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      padding: 12px 14px;
+      color: #ffffff;
+      font-weight: 700;
+      background: rgba(43, 32, 38, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 8px;
+      backdrop-filter: blur(7px);
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      box-shadow: 0 10px 22px rgba(104, 51, 73, 0.08);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 210px;
+      display: block;
+      object-fit: cover;
+      transition: transform 320ms ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .photo-card p {
+      margin: 0;
+      padding: 12px 14px;
+      color: var(--muted);
+      font-size: 14px;
+      background: #fff9fb;
+    }
+
+    figure {
+      margin: 0;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 22px rgba(104, 51, 73, 0.08);
+    }
+
+    figure img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    figcaption {
+      padding: 12px 14px;
+      color: var(--muted);
+      font-size: 13px;
+      background: #fff9fb;
+    }
+
+    .timeline {
+      position: relative;
+      margin-top: 18px;
+      padding-left: 28px;
+      border-left: 4px solid #e9b4c9;
+    }
+
+    .event {
+      position: relative;
+      margin: 0 0 18px;
+      padding: 16px 18px;
+      background: linear-gradient(90deg, #fff8fb 0%, #fffdf8 100%);
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 18px rgba(104, 51, 73, 0.05);
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -39px;
+      top: 18px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--paper);
+    }
+
+    .date {
+      font-weight: bold;
+      color: #8f2b54;
+    }
+
+    em {
+      color: #7f294f;
+      font-style: italic;
+      font-weight: bold;
+    }
+
+    .deity-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .source-list a {
+      color: var(--accent-2);
+      word-break: break-word;
+      font-weight: bold;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    .source-list p {
+      margin: 8px 0;
+      padding: 10px 12px;
+      background: #f8fbfb;
+      border: 1px solid #dceced;
+      border-radius: 8px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 720ms ease, transform 720ms ease;
+      will-change: opacity, transform;
+    }
+
+    .reveal.from-left {
+      transform: translateX(-42px);
+    }
+
+    .reveal.from-right {
+      transform: translateX(42px);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    .hero .kicker,
+    .hero h1,
+    .hero p {
+      animation: heroRise 850ms ease both;
+    }
+
+    .hero h1 {
+      animation-delay: 120ms;
+    }
+
+    .hero p {
+      animation-delay: 240ms;
+    }
+
+    @keyframes heroRise {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal,
+      .reveal.from-left,
+      .reveal.from-right,
+      .hero .kicker,
+      .hero h1,
+      .hero p {
+        opacity: 1;
+        transform: none;
+        animation: none;
+        transition: none;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        padding: 14px;
+      }
+
+      .hero {
+        min-height: 360px;
+        padding: 24px;
+      }
+
+      .hero::after {
+        inset: 10px;
+      }
+
+      .section {
+        padding: 20px;
+      }
+
+      .nav {
+        position: static;
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+      }
+
+      .nav a {
+        flex: 0 0 auto;
+      }
+
+      .grid,
+      .image-row,
+      .deity-list,
+      .visual-strip,
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <span class="kicker">India • cultura • espiritualidad</span>
+        <h1>Hinduismo</h1>
+        <p>Origen geográfico, historia, aportes culturales y creencias religiosas de una de las tradiciones vivas más antiguas del mundo.</p>
+      </div>
+    </section>
+    <p class="note">Nota: el hinduismo no es un país; es una religión y tradición cultural originada principalmente en India y el subcontinente indio.</p>
+
+    <nav class="nav" aria-label="Secciones principales">
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#historia">Historia</a>
+      <a href="#doctrina">Doctrina</a>
+      <a href="#opinion">Opinión</a>
+    </nav>
+
+    <section class="section" id="ubicacion">
+      <h2>Ubicación geográfica</h2>
+      <p>
+        El hinduismo se desarrolló principalmente en el subcontinente indio, especialmente en las zonas relacionadas con los ríos
+        Indo y Ganges. Esta región incluye la India actual y áreas cercanas del sur de Asia. La geografía influyó mucho en sus prácticas:
+        los ríos, montañas, bosques y ciclos de lluvia se volvieron parte de la vida cotidiana y de la espiritualidad.
+      </p>
+
+      <div class="grid">
+        <div class="item">
+          <strong>Clima</strong>
+          India tiene climas muy variados: zonas tropicales, regiones secas, costas húmedas y áreas frías en el Himalaya.
+          El monzón fue esencial para la agricultura y para los calendarios religiosos.
+        </div>
+        <div class="item">
+          <strong>Recursos naturales</strong>
+          Los ríos, tierras fértiles, bosques, especias, algodón, arroz, trigo y minerales sostuvieron aldeas, ciudades,
+          comercio y centros religiosos.
+        </div>
+        <div class="item">
+          <strong>Estilo de vida</strong>
+          La agricultura, la vida familiar, las peregrinaciones, los baños rituales en ríos sagrados y los festivales
+          marcaron la organización social y religiosa.
+        </div>
+      </div>
+
+      <div class="image-row">
+        <figure>
+          <img src="https://elordenmundial.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/04/mapa-politico-india-asia.png.webp" alt="Mapa de India" />
+          <figcaption>Mapa de India, región principal donde se desarrolló el hinduismo.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ganges%20River%20bank%20in%20Varanasi.jpg" alt="Río Ganges en Varanasi" />
+          <figcaption>El río Ganges es uno de los lugares más sagrados para muchos hindúes.</figcaption>
+        </figure>
+      </div>
+
+      <div class="visual-strip">
+        <div class="visual-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Floating%20diyas%20on%20Water%20Diwali%202011.jpg" alt="Lámparas flotantes de Diwali" />
+          <span>La luz simboliza esperanza, purificación y presencia espiritual.</span>
+        </div>
+        <div class="visual-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nelumbo%20nucifera%20%28Indian%20Lotus%29%20in%20Hyderabad%20W%20IMG%208736.jpg" alt="Flores de loto en un estanque" />
+          <span>El loto representa pureza, belleza y elevación espiritual.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="historia">
+      <h2>Historia</h2>
+      <h3>Cronología de eventos</h3>
+      <div class="timeline">
+        <div class="event">
+          <span class="date">c. 2600-1900 a. C.</span>
+          Civilización del valle del Indo, con ciudades como Harappa y Mohenjo-Daro. Algunos símbolos y prácticas pudieron influir en tradiciones posteriores.
+        </div>
+        <div class="event">
+          <span class="date">c. 1500-500 a. C.</span>
+          Periodo védico. Se componen los Vedas, textos sagrados con himnos, rituales y enseñanzas religiosas.
+        </div>
+        <div class="event">
+          <span class="date">c. 800-300 a. C.</span>
+          Composición de muchas Upanishads, textos filosóficos sobre Brahman, Atman, karma, samsara y liberación espiritual.
+        </div>
+        <div class="event">
+          <span class="date">c. 400 a. C.-400 d. C.</span>
+          Desarrollo de grandes epopeyas como el Mahabharata y el Ramayana; la Bhagavad Gita se vuelve un texto central.
+        </div>
+        <div class="event">
+          <span class="date">siglos IV-VI d. C.</span>
+          Periodo gupta, asociado con avances en arte, literatura, matemáticas, astronomía y templos hinduistas.
+        </div>
+        <div class="event">
+          <span class="date">siglos VII-XVII</span>
+          Crecen los movimientos bhakti, centrados en la devoción personal a deidades como Vishnu, Krishna, Rama, Shiva y Devi.
+        </div>
+        <div class="event">
+          <span class="date">siglos XIX-XX</span>
+          Reformadores como Ram Mohan Roy, Vivekananda y Gandhi reinterpretan ideas hindúes en diálogo con la modernidad.
+        </div>
+        <div class="event">
+          <span class="date">actualidad</span>
+          El hinduismo sigue vivo en India y en comunidades de todo el mundo, con gran diversidad de prácticas regionales.
+        </div>
+      </div>
+
+      <h3>Contribuciones culturales</h3>
+      <p>
+        El hinduismo y la civilización india aportaron literatura, filosofía, yoga, meditación, arquitectura de templos, música,
+        danza, pintura, ideas sobre karma y dharma, y avances científicos como el uso del cero y desarrollos en astronomía y matemáticas.
+        Sus relatos, como el Ramayana y el Mahabharata, influyeron en el arte, la moral, el teatro y las culturas del sur y sudeste asiático.
+      </p>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="https://www.easternengineeringgroup.com/wp-content/themes/yootheme/cache/d1/meenakshi-temple-architecture-gopuram-detail-d17bbffc.webp" alt="Torres del templo Meenakshi" />
+          <p>Los templos muestran el desarrollo artístico, religioso y arquitectónico.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%281%29%20Aarti%20Thali%2C%20Prayer%20Plate%20India.jpg" alt="Bandeja ritual con lámparas encendidas" />
+          <p>Los rituales usan luz, flores, cantos y ofrendas como símbolos sagrados.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ganges%20River%20bank%20in%20Varanasi.jpg" alt="Ghats de Varanasi" />
+          <p>Varanasi reúne historia, peregrinación, muerte, purificación y memoria.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="doctrina">
+      <h2>Doctrina religiosa</h2>
+      <p>
+        El hinduismo es una tradición diversa. Puede incluir devoción a muchos dioses, culto a una deidad principal, filosofía espiritual,
+        rituales familiares, peregrinaciones, yoga y meditación. Algunas ideas centrales son el dharma, el karma, el samsara y el moksha.
+      </p>
+
+      <h3>Dioses</h3>
+      <div class="deity-list">
+        <div class="item"><strong>Brahma</strong>Dios creador, asociado con el origen del universo.</div>
+        <div class="item"><strong>Vishnu</strong>Dios preservador; sus avatares incluyen Rama y Krishna.</div>
+        <div class="item"><strong>Shiva</strong>Dios de la transformación, la destrucción renovadora, la meditación y el ascetismo.</div>
+        <div class="item"><strong>Devi / Shakti</strong>La gran diosa; representa energía divina, poder, protección y maternidad.</div>
+        <div class="item"><strong>Lakshmi</strong>Diosa de la prosperidad, la fortuna y la belleza.</div>
+        <div class="item"><strong>Saraswati</strong>Diosa del conocimiento, la música, el aprendizaje y las artes.</div>
+        <div class="item"><strong>Ganesha</strong>Dios con cabeza de elefante; protector, removedor de obstáculos e inicio de nuevos caminos.</div>
+        <div class="item"><strong>Krishna</strong>Avatar de Vishnu; símbolo de amor divino, sabiduría y guía espiritual.</div>
+      </div>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Idol%20of%20Lord%20Ganesha%20worshipped%20on%20the%20occasion%20of%20Ganesh%20Chaturthi.jpg" alt="Imagen de Ganesha decorada" />
+          <p>Ganesha se asocia con los comienzos, la sabiduría y la superación de obstáculos.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hindu%20Goddess%20Lakshmi%20in%20home%20temple.jpg" alt="Imagen de Lakshmi con flores" />
+          <p>Lakshmi representa prosperidad, belleza y abundancia espiritual.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shiva%20as%20Lord%20of%20the%20Dance%20%28Nataraja%29.jpg" alt="Escultura de Shiva Nataraja" />
+          <p>Shiva expresa transformación, renovación y energía cósmica.</p>
+        </div>
+      </div>
+
+      <h3>Libros sagrados</h3>
+      <p>
+        Los principales textos sagrados incluyen los Vedas, las Upanishads, el Mahabharata, el Ramayana, la Bhagavad Gita y los Puranas.
+        Los Vedas contienen himnos y rituales antiguos. Las Upanishads reflexionan sobre el alma y la realidad última. La Bhagavad Gita
+        enseña sobre deber, devoción, conocimiento y acción correcta.
+      </p>
+
+      <h3>Lugares sagrados</h3>
+      <p>
+        Entre los lugares sagrados están el río Ganges, Varanasi, Haridwar, Rishikesh, Mathura, Ayodhya y muchos templos dedicados a
+        Shiva, Vishnu, Devi y otras deidades. Los templos son espacios de darshan, es decir, encuentro visual y espiritual con la deidad.
+      </p>
+
+      <h3>Características de los dioses</h3>
+      <p>
+        Las deidades hindúes suelen tener símbolos que comunican sus poderes. Vishnu sostiene una concha y un disco; Shiva se asocia con
+        el tridente, el tambor y el tercer ojo; Ganesha representa sabiduría y superación de obstáculos; Lakshmi aparece con lotos y monedas,
+        símbolos de prosperidad. Estos atributos reflejan valores como equilibrio, sabiduría, protección, abundancia y renovación.
+      </p>
+
+      <h3>Planta sagrada</h3>
+      <p>
+        El loto es una planta sagrada muy importante. Simboliza pureza espiritual, belleza y elevación, porque crece en el agua lodosa
+        pero florece limpia. Diosas como Lakshmi y Saraswati suelen representarse sobre un loto. También es importante la planta tulsi,
+        asociada con Vishnu y usada en devociones domésticas.
+      </p>
+
+      <h3>Animal sagrado</h3>
+      <p>
+        La vaca es uno de los animales más sagrados dentro del hinduismo. Simboliza vida, generosidad, maternidad y no violencia. También
+        son importantes Nandi, el toro de Shiva; Garuda, ave asociada con Vishnu; y el elefante, relacionado con Ganesha.
+      </p>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nelumbo%20nucifera%20%28Indian%20Lotus%29%20in%20Hyderabad%20W%20IMG%208736.jpg" alt="Loto sagrado" />
+          <p>El loto une belleza natural y significado espiritual.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Man%20Pays%20Homage%20to%20Garlanded%20Cow%20Statue%20-%20Banaras%20Hindu%20University%20-%20Varanasi%20-%20Uttar%20Pradesh%20-%20India%20%2812519462165%29.jpg" alt="Devoto frente a una estatua de vaca decorada" />
+          <p>La vaca simboliza generosidad, vida y respeto por los seres vivos.</p>
+        </div>
+        <div class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%281%29%20Aarti%20Thali%2C%20Prayer%20Plate%20India.jpg" alt="Objetos de puja" />
+          <p>Flores, luz, agua e incienso forman parte de la puja cotidiana.</p>
+        </div>
+      </div>
+
+      <h3>Objetos sagrados</h3>
+      <p>
+        Entre los objetos sagrados están las imágenes o murti de los dioses, el lingam de Shiva, lámparas de aceite, campanas, rosarios
+        de oración, vasijas de agua, flores, incienso y polvos como cúrcuma o kumkum. Se usan en rituales de puja para ofrecer luz,
+        alimento, aroma, agua y respeto a la deidad.
+      </p>
+
+      <h3>Mitos de la creación</h3>
+      <p>
+        Hay varios mitos de creación. En algunos relatos, Brahma crea el universo; en otros, Vishnu descansa sobre la serpiente cósmica
+        y de su ombligo surge un loto del cual nace Brahma. También existe la idea de ciclos cósmicos: el universo se crea, se conserva,
+        se destruye y vuelve a comenzar. Esto muestra una visión del tiempo como repetición y renovación.
+      </p>
+
+      <h3>Ritos funerarios</h3>
+      <p>
+        En muchas comunidades hindúes, el rito funerario principal es la cremación. El fuego ayuda a liberar el alma del cuerpo físico.
+        La familia realiza oraciones, ofrendas y rituales posteriores para honrar al difunto. En lugares como Varanasi, morir o ser cremado
+        cerca del Ganges se considera especialmente significativo.
+      </p>
+
+      <h3>Vida más allá de la muerte</h3>
+      <p>
+        El hinduismo enseña que el alma, o Atman, continúa después de la muerte. Según el karma, puede renacer en otra vida dentro del
+        ciclo de samsara. La meta espiritual es alcanzar moksha, la liberación del ciclo de nacimiento y muerte, mediante conocimiento,
+        devoción, acción correcta o disciplina espiritual.
+      </p>
+    </section>
+
+    <section class="section" id="opinion">
+      <h2>Opinión personal</h2>
+      <p>
+        Lo más interesante del hinduismo es su diversidad: no depende de una sola doctrina, sino de muchos caminos espirituales. Me parece
+        importante cómo relaciona la naturaleza, los ríos, los animales, las plantas, la familia y la vida diaria con lo sagrado. Comparado
+        con religiones modernas más centradas en un solo libro o una sola institución, el hinduismo parece más plural y flexible, aunque
+        conserva ideas profundas como el karma, el dharma y la búsqueda de liberación espiritual.
+      </p>
+    </section>
+  </main>
+  <script>
+    const animatedElements = document.querySelectorAll(".section, .item, .event, figure, .note, .visual-card, .photo-card");
+
+    animatedElements.forEach((element, index) => {
+      element.classList.add("reveal");
+
+      if (element.classList.contains("item") || element.tagName.toLowerCase() === "figure") {
+        element.classList.add(index % 2 === 0 ? "from-left" : "from-right");
+      }
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.14,
+      rootMargin: "0px 0px -70px 0px"
+    });
+
+    animatedElements.forEach((element) => revealObserver.observe(element));
+  </script>
+</body>
+</html>
